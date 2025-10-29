@@ -1,0 +1,135 @@
+/* 🌍 Travel Agency Website Auth Page Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.auth-page {
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1740&q=80') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: brightness(0.9);
+}
+
+.auth-container {
+    background: rgba(255, 255, 255, 0.95);
+    width: 900px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.auth-left {
+    flex: 1;
+    background: linear-gradient(135deg, #00bcd4, #006064);
+    color: #fff;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-left h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.auth-left h1 span {
+    color: #ffeb3b;
+}
+
+.auth-left p {
+    font-size: 18px;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.auth-right {
+    flex: 1;
+    padding: 50px 40px;
+}
+
+.auth-right h2 {
+    color: #006064;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.auth-right p {
+    margin-bottom: 20px;
+    color: #444;
+    font-size: 15px;
+}
+
+.auth-right label {
+    display: block;
+    font-weight: 500;
+    margin: 10px 0 5px;
+}
+
+.auth-right input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+.auth-right input:focus {
+    border-color: #00bcd4;
+    box-shadow: 0 0 4px #00bcd4;
+}
+
+.auth-right button {
+    width: 100%;
+    padding: 10px;
+    background: #00bcd4;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.auth-right button:hover {
+    background: #0097a7;
+}
+
+.link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.link a {
+    color: #00bcd4;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 800px) {
+    .auth-container {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+    }
+    .auth-left, .auth-right {
+        padding: 30px;
+        text-align: center;
+    }
+}

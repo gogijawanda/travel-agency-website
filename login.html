@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelX | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-left">
+            <h1>Travel<span>X</span></h1>
+            <p>Explore the world with us — book flights, hotels, and unforgettable adventures.</p>
+        </div>
+
+        <div class="auth-right">
+            <h2>Welcome Back ✈️</h2>
+            <p>Login to continue your journey</p>
+
+            <form onsubmit="return validateLogin()">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <button type="submit">Login</button>
+
+                <p class="link">Don’t have an account? <a href="signup.html">Sign up here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function validateLogin() {
+            let email = document.getElementById("email").value.trim();
+            let pass = document.getElementById("password").value.trim();
+
+            if (email === "" || pass === "") {
+                alert("Please fill all fields!");
+                return false;
+            }
+
+            alert("Login successful!");
+            window.location.href = "index.html";
+            return false;
+        }
+    </script>
+
+</body>
+</html>

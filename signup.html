@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelX | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-left">
+            <h1>Travel<span>X</span></h1>
+            <p>Join our travel community and start exploring the world today!</p>
+        </div>
+
+        <div class="auth-right">
+            <h2>Create Account 🌎</h2>
+            <p>Adventure begins with a single click</p>
+
+            <form onsubmit="return validateSignup()">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create password" required>
+
+                <label for="confirm">Confirm Password</label>
+                <input type="password" id="confirm" placeholder="Confirm password" required>
+
+                <button type="submit">Sign Up</button>
+                <p class="link">Already have an account? <a href="login.html">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script>
+       
+        function validateSignup() {
+            let name = document.getElementById("fullname").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let pass = document.getElementById("password").value;
+            let confirm = document.getElementById("confirm").value;
+
+            if (name === "" || email === "" || pass === "" || confirm === "") {
+                alert("All fields are required!");
+                return false;
+            }
+            if (pass.length < 8) {
+                alert("Password must be at least 8 characters!");
+                return false;
+            }
+            if (pass !== confirm) {
+                alert("Passwords do not match!");
+                return false;
+            }
+            alert("Sign up successful! 🌴 Welcome, " + name + "!");
+            window.location.href = "login.html";
+            return false;
+        }
+    </script>
+
+</body>
+</html>
